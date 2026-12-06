@@ -1,41 +1,41 @@
 {
-"at": "12-06 16:35",
+"at": "12-07 02:53",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "日銀 1.5%程度に今月利上げへ",
-"link": "https://news.yahoo.co.jp/pickup/6605253"
+"title": "高市内閣支持率55.5%に下落 JNN",
+"link": "https://news.yahoo.co.jp/pickup/6605300"
 },
 {
-"title": "米国株 1日23時間取引を開始へ",
-"link": "https://news.yahoo.co.jp/pickup/6605249"
+"title": "前橋市のクマ巡る対応 専門家指摘",
+"link": "https://news.yahoo.co.jp/pickup/6605297"
 },
 {
-"title": "「物価高倒産」居酒屋店主の苦境",
-"link": "https://news.yahoo.co.jp/pickup/6605254"
+"title": "露兵70万人死亡推計 露外相認めず",
+"link": "https://news.yahoo.co.jp/pickup/6605296"
 },
 {
-"title": "前橋市で緊急銃猟 クマを駆除",
-"link": "https://news.yahoo.co.jp/pickup/6605251"
+"title": "神戸死亡ひき逃げ 降車も救助せず",
+"link": "https://news.yahoo.co.jp/pickup/6605304"
 },
 {
-"title": "浴槽で父を殺そうとした疑い 逮捕",
-"link": "https://news.yahoo.co.jp/pickup/6605252"
+"title": "九份観光で不明の邦人か 遺体発見",
+"link": "https://news.yahoo.co.jp/pickup/6605277"
 },
 {
-"title": "若年層でNISA取り崩す動き なぜ",
-"link": "https://news.yahoo.co.jp/pickup/6605234"
+"title": "妻が事故 小泉進次郎氏「おわび」",
+"link": "https://news.yahoo.co.jp/pickup/6605302"
 },
 {
-"title": "福岡国際マラソン中止 相沢晃動揺",
-"link": "https://news.yahoo.co.jp/pickup/6605246"
+"title": "卓球混合団体W杯 日本は銀メダル",
+"link": "https://news.yahoo.co.jp/pickup/6605303"
 },
 {
-"title": "NAHAマラソン 暑さで打ち切りに",
-"link": "https://news.yahoo.co.jp/pickup/6605230"
+"title": "学童大会にヌートバー登場 大歓声",
+"link": "https://news.yahoo.co.jp/pickup/6605298"
 }
 ]
 },
@@ -44,8 +44,12 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "九州北部 夜にかけ大雨続く恐れ",
-"link": "https://news.yahoo.co.jp/pickup/6605242"
+"title": "西日本で大雨長引く 土砂災害警戒",
+"link": "https://news.yahoo.co.jp/pickup/6605282"
+},
+{
+"title": "高市内閣支持率55.5%に下落 JNN",
+"link": "https://news.yahoo.co.jp/pickup/6605300"
 },
 {
 "title": "国会 消費減税採決へ大詰めの攻防",
@@ -56,24 +60,20 @@
 "link": "https://news.yahoo.co.jp/pickup/6605245"
 },
 {
-"title": "裏金議員 パーティー再開が相次ぐ",
-"link": "https://news.yahoo.co.jp/pickup/6605175"
+"title": "共産が綱領改定へ 志位氏語る狙い",
+"link": "https://news.yahoo.co.jp/pickup/6605264"
 },
 {
-"title": "安保関連費 12分野に拡充へ調整",
-"link": "https://news.yahoo.co.jp/pickup/6605188"
-},
-{
-"title": "首相 公務含め普段はメイク自費",
-"link": "https://news.yahoo.co.jp/pickup/6605155"
-},
-{
-"title": "うつろ舟伝説 新史料発見が相次ぐ",
-"link": "https://news.yahoo.co.jp/pickup/6605158"
+"title": "中国富裕層向け移民ビジネス 実態",
+"link": "https://news.yahoo.co.jp/pickup/6605291"
 },
 {
 "title": "43歳保護司 更生を支え続ける理由",
 "link": "https://news.yahoo.co.jp/pickup/6605241"
+},
+{
+"title": "妻が事故 小泉進次郎氏「おわび」",
+"link": "https://news.yahoo.co.jp/pickup/6605302"
 }
 ]
 },
@@ -82,32 +82,32 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "米機墜落は別米機の誤射 イラン軍",
-"link": "https://news.yahoo.co.jp/pickup/6605149"
+"title": "露兵70万人死亡推計 露外相認めず",
+"link": "https://news.yahoo.co.jp/pickup/6605296"
 },
 {
-"title": "米国防長官 日本の防衛費増額期待",
-"link": "https://news.yahoo.co.jp/pickup/6605202"
+"title": "米 日本の防衛費規模に不満伝達",
+"link": "https://news.yahoo.co.jp/pickup/6605294"
+},
+{
+"title": "半導体対中密輸か 台湾NVIDIA社員",
+"link": "https://news.yahoo.co.jp/pickup/6605295"
+},
+{
+"title": "14年に不明 マレーシア機捜索再開",
+"link": "https://news.yahoo.co.jp/pickup/6605262"
 },
 {
 "title": "元少佐の銃殺刑を執行 アメリカ軍",
 "link": "https://news.yahoo.co.jp/pickup/6605196"
 },
 {
-"title": "日本語文書の真偽で露が英仏非難",
-"link": "https://news.yahoo.co.jp/pickup/6605122"
-},
-{
 "title": "ホルムズ海峡でタンカー5隻が爆発",
 "link": "https://news.yahoo.co.jp/pickup/6605219"
 },
 {
-"title": "ウ侵攻で露兵60万人超死亡 英推計",
-"link": "https://news.yahoo.co.jp/pickup/6605184"
-},
-{
-"title": "トンネルで車両火災26人死亡 中国",
-"link": "https://news.yahoo.co.jp/pickup/6605121"
+"title": "九份観光で不明の邦人か 遺体発見",
+"link": "https://news.yahoo.co.jp/pickup/6605277"
 },
 {
 "title": "事故のバイクに安全祈願が殺到 印",
@@ -128,28 +128,28 @@
 "link": "https://news.yahoo.co.jp/pickup/6605249"
 },
 {
-"title": "「物価高倒産」居酒屋店主の苦境",
-"link": "https://news.yahoo.co.jp/pickup/6605254"
-},
-{
-"title": "老舗かまぼこ製造 倒産廃業相次ぐ",
-"link": "https://news.yahoo.co.jp/pickup/6605203"
+"title": "居酒屋倒産 過去最多ペースの実情",
+"link": "https://news.yahoo.co.jp/pickup/6605257"
 },
 {
 "title": "西成の病院で看護師一斉退職 真相",
 "link": "https://news.yahoo.co.jp/pickup/6605214"
 },
 {
+"title": "1着10万円も 飲食が服を売る理由",
+"link": "https://news.yahoo.co.jp/pickup/6605270"
+},
+{
+"title": "シニア向け一人参加ツアー 人気",
+"link": "https://news.yahoo.co.jp/pickup/6605259"
+},
+{
 "title": "若年層でNISA取り崩す動き なぜ",
 "link": "https://news.yahoo.co.jp/pickup/6605234"
 },
 {
-"title": "忘年会参加に積極的? 若手の意識",
-"link": "https://news.yahoo.co.jp/pickup/6605236"
-},
-{
-"title": "金沢おでん 値上げ続くも連日行列",
-"link": "https://news.yahoo.co.jp/pickup/6605222"
+"title": "たこ焼き ソースいつからコッテリ",
+"link": "https://news.yahoo.co.jp/pickup/6605273"
 }
 ]
 },
@@ -157,6 +157,10 @@
 "name": "IT",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "「人間証明」実用化 AI悪用に対抗",
+"link": "https://news.yahoo.co.jp/pickup/6605274"
+},
 {
 "title": "AI大手2社 ネットの脆弱性に声明",
 "link": "https://news.yahoo.co.jp/pickup/6605210"
@@ -184,10 +188,6 @@
 {
 "title": "富岳への不正アクセス 理研が謝罪",
 "link": "https://news.yahoo.co.jp/pickup/6604969"
-},
-{
-"title": "AI玩具 子に贈る前に考えたい点",
-"link": "https://news.yahoo.co.jp/pickup/6604960"
 }
 ]
 },
@@ -195,6 +195,18 @@
 "name": "科学",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "太平洋側で梅雨のような天気 なぜ",
+"link": "https://news.yahoo.co.jp/pickup/6605290"
+},
+{
+"title": "重症ぜんそく薬の効果予測へ 研究",
+"link": "https://news.yahoo.co.jp/pickup/6605288"
+},
+{
+"title": "指3本の右手 泣いた娘が母に手紙",
+"link": "https://news.yahoo.co.jp/pickup/6605272"
+},
 {
 "title": "千葉豪雨の日になぜ運転 行動分析",
 "link": "https://news.yahoo.co.jp/pickup/6605244"
@@ -214,18 +226,6 @@
 {
 "title": "「最強」培養筋肉 百円玉持ち上げ",
 "link": "https://news.yahoo.co.jp/pickup/6604973"
-},
-{
-"title": "熱中症とアルツハイマー関連 研究",
-"link": "https://news.yahoo.co.jp/pickup/6604935"
-},
-{
-"title": "子の口の異物を放置 歯科医師警鐘",
-"link": "https://news.yahoo.co.jp/pickup/6604930"
-},
-{
-"title": "小惑星に有機リン酸エステル 初",
-"link": "https://news.yahoo.co.jp/pickup/6604904"
 }
 ]
 },
@@ -234,12 +234,28 @@
 "src": "朝日新聞",
 "items": [
 {
-"title": "那覇マラソンが異例の途中打ち切り　暑さ指数が「厳重警戒」に",
-"link": "http://www.asahi.com/articles/ASVD61QXMVD6TPOB004M.html?ref=rss"
+"title": "前橋市「クマの行動、想定外」　静かな住宅街に響き渡った5発の銃声",
+"link": "http://www.asahi.com/articles/ASVD63R8LVD6UTNB00KM.html?ref=rss"
 },
 {
-"title": "クマが出没2人けが　緊急銃猟を実施、前橋市　捕獲対象だった個体か",
+"title": "滝川クリステルさんの車が警備員と息子に衝突　港区のスーパー駐車場",
+"link": "http://www.asahi.com/articles/ASVD6323NVD6UEFT00LM.html?ref=rss"
+},
+{
+"title": "JR中野駅西側で新駅舎と南北通路が開業　周辺で進むタワマン再開発",
+"link": "http://www.asahi.com/articles/ASVD61TRWVD6OXIE00HM.html?ref=rss"
+},
+{
+"title": "クマ出没2人けが、銃で1頭駆除　わなから逃走？前橋市長「おわび」",
 "link": "http://www.asahi.com/articles/ASVD57J3BVD5UHNB006M.html?ref=rss"
+},
+{
+"title": "クマによる被害で前橋市長が「おわび」　排水路から脱出か、2人けが",
+"link": "http://www.asahi.com/articles/ASVD62PCHVD6UTNB003M.html?ref=rss"
+},
+{
+"title": "那覇マラソンが異例の途中打ち切り　暑さ指数が「厳重警戒」に",
+"link": "http://www.asahi.com/articles/ASVD61QXMVD6TPOB004M.html?ref=rss"
 },
 {
 "title": "ホッキョクグマ「モモ太」1歳の誕生日、氷のケーキでお祝い　秋田",
@@ -258,20 +274,16 @@
 "link": "http://www.asahi.com/articles/ASVD52TN2VD5UTIL00WM.html?ref=rss"
 },
 {
-"title": "「校長に負担させるのは問題」3700万円自腹、識者が問う市の責任",
-"link": "http://www.asahi.com/articles/ASVD31D0SVD3PTIL011M.html?ref=rss"
+"title": "神戸の大迫がJ1史上18人目の通算100得点　広島戦で決勝ゴール",
+"link": "http://www.asahi.com/articles/ASVD63RRNVD6PTQP003M.html?ref=rss"
 },
 {
-"title": "特殊詐欺広報コンテスト「まずは、疑え」佐賀県立高など10作品入賞",
-"link": "http://www.asahi.com/articles/ASVD42QBGVD4UTIL00ZM.html?ref=rss"
+"title": "明大、存在感示した縁の下の力持ち　ラグビー早明戦制して対抗戦連覇",
+"link": "http://www.asahi.com/articles/ASVD63DR8VD6UTQP00JM.html?ref=rss"
 },
 {
-"title": "町田消防署で消防士が暴行、負傷させたか　罰金20万円の略式命令",
-"link": "http://www.asahi.com/articles/ASVD42J5CVD4OXIE03BM.html?ref=rss"
-},
-{
-"title": "東京ドームシティ従業員死亡事故　「容疑者不詳」で書類送検　警視庁",
-"link": "http://www.asahi.com/articles/ASVD43G8XVD4UTIL00DM.html?ref=rss"
+"title": "平良海馬も登壇　データ活用の重要性を語る　日本野球学会",
+"link": "http://www.asahi.com/articles/ASVD63FL3VD6PTQP007M.html?ref=rss"
 },
 {
 "title": "福岡国際マラソンが大雨で中止　日本代表選考レースでは異例",
@@ -280,18 +292,6 @@
 {
 "title": "紛糾する大リーグ、トランプ氏が介入も　選手会は約2年分の闘争資金",
 "link": "http://www.asahi.com/articles/ASVD52CJ0VD5UTQP01FM.html?ref=rss"
-},
-{
-"title": "プロ野球選手への誹謗中傷、一線越えれば「法的措置」訴える選手会",
-"link": "http://www.asahi.com/articles/ASVCS0PNSVCSUTQP011M.html?ref=rss"
-},
-{
-"title": "巨人・松本剛が不振時に浴びた「誹謗中傷」　どう感じ、向き合ったか",
-"link": "http://www.asahi.com/articles/ASVCS0RQRVCSUTQP00RM.html?ref=rss"
-},
-{
-"title": "ラグビー協会会長「個人的には継続して」　エディーHCの去就巡り",
-"link": "http://www.asahi.com/articles/ASVD42PNLVD4UTQP00XM.html?ref=rss"
 }
 ]
 }
