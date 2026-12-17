@@ -1,41 +1,41 @@
 {
-"at": "12-17 04:27",
+"at": "12-17 10:47",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "G20 米大統領の「G2」演出目立つ",
-"link": "https://news.yahoo.co.jp/pickup/6606499"
+"title": "自衛官ら逮捕 傷害致死容疑も視野",
+"link": "https://news.yahoo.co.jp/pickup/6606519"
 },
 {
-"title": "世界で341人拘束 報道の自由は",
-"link": "https://news.yahoo.co.jp/pickup/6606497"
+"title": "イスラエルが国連軍誤射 4人死亡",
+"link": "https://news.yahoo.co.jp/pickup/6606523"
 },
 {
-"title": "私的訓練 報道後も内部説明一貫か",
-"link": "https://news.yahoo.co.jp/pickup/6606501"
+"title": "車が6台に衝突し11人重軽傷 逃走",
+"link": "https://news.yahoo.co.jp/pickup/6606525"
 },
 {
-"title": "ホテル火災 客救助の米兵に感謝状",
-"link": "https://news.yahoo.co.jp/pickup/6606503"
+"title": "路上で刺されるなど2人負傷 大阪",
+"link": "https://news.yahoo.co.jp/pickup/6606531"
 },
 {
-"title": "最強開運日 宝くじ売り場に人人人",
-"link": "https://news.yahoo.co.jp/pickup/6606495"
+"title": "新免税制度 買い物控える訪日客",
+"link": "https://news.yahoo.co.jp/pickup/6606522"
 },
 {
-"title": "横浜・織田翔希 巨人入りを決断",
-"link": "https://news.yahoo.co.jp/pickup/6606504"
+"title": "織田 ポスティングも決断後押しか",
+"link": "https://news.yahoo.co.jp/pickup/6606529"
 },
 {
-"title": "河合郁人と専属契約解除 STARTO",
-"link": "https://news.yahoo.co.jp/pickup/6606505"
+"title": "2030年W杯も48カ国開催決定 FIFA",
+"link": "https://news.yahoo.co.jp/pickup/6606532"
 },
 {
-"title": "名探偵津田 番組表に壮大な仕掛け",
-"link": "https://news.yahoo.co.jp/pickup/6606502"
+"title": "契約解除の河合 出演予定番組多数",
+"link": "https://news.yahoo.co.jp/pickup/6606513"
 }
 ]
 },
@@ -44,20 +44,20 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
+"title": "自衛官ら逮捕 傷害致死容疑も視野",
+"link": "https://news.yahoo.co.jp/pickup/6606519"
+},
+{
+"title": "私的訓練 陸自隊員ら5人を逮捕",
+"link": "https://news.yahoo.co.jp/pickup/6606509"
+},
+{
 "title": "私的訓練 口外で数百万円要求か",
 "link": "https://news.yahoo.co.jp/pickup/6606496"
 },
 {
 "title": "私的訓練 報道後も内部説明一貫か",
 "link": "https://news.yahoo.co.jp/pickup/6606501"
-},
-{
-"title": "3尉死亡 防衛相の責任問題が浮上",
-"link": "https://news.yahoo.co.jp/pickup/6606438"
-},
-{
-"title": "私的訓練 指導役が同意書求めたか",
-"link": "https://news.yahoo.co.jp/pickup/6606491"
 },
 {
 "title": "首相と習氏対話「台湾」発言後初",
@@ -68,8 +68,8 @@
 "link": "https://news.yahoo.co.jp/pickup/6606475"
 },
 {
-"title": "奨学金利率上昇 想定外の返済負担",
-"link": "https://news.yahoo.co.jp/pickup/6606456"
+"title": "キャリア官僚秋採用 倍率は13.6倍",
+"link": "https://news.yahoo.co.jp/pickup/6606527"
 },
 {
 "title": "妻の事故時SP不在は防衛相の判断",
@@ -90,10 +90,6 @@
 "link": "https://news.yahoo.co.jp/pickup/6606439"
 },
 {
-"title": "米中会談「貿易戦争」巡り議論か",
-"link": "https://news.yahoo.co.jp/pickup/6606434"
-},
-{
 "title": "G20 米大統領の「G2」演出目立つ",
 "link": "https://news.yahoo.co.jp/pickup/6606499"
 },
@@ -102,16 +98,20 @@
 "link": "https://news.yahoo.co.jp/pickup/6606458"
 },
 {
-"title": "G20 米大統領の歓待で日中に差は",
-"link": "https://news.yahoo.co.jp/pickup/6606435"
-},
-{
-"title": "G20閉幕 トランプ氏「成功」も溝",
-"link": "https://news.yahoo.co.jp/pickup/6606403"
+"title": "イスラエルが国連軍誤射 4人死亡",
+"link": "https://news.yahoo.co.jp/pickup/6606523"
 },
 {
 "title": "ウ大統領 戦争終結するなら退任も",
 "link": "https://news.yahoo.co.jp/pickup/6606427"
+},
+{
+"title": "極端な10年 グテレス氏最後の会見",
+"link": "https://news.yahoo.co.jp/pickup/6606520"
+},
+{
+"title": "バンクシーが新作公開 ウェールズ",
+"link": "https://news.yahoo.co.jp/pickup/6606508"
 }
 ]
 },
@@ -119,10 +119,6 @@
 "name": "経済",
 "src": "Yahoo!ニュース",
 "items": [
-{
-"title": "三菱重に下請法違反で勧告 公取委",
-"link": "https://news.yahoo.co.jp/pickup/6606453"
-},
 {
 "title": "情報漏えい パーク24に行政指導",
 "link": "https://news.yahoo.co.jp/pickup/6606490"
@@ -144,12 +140,16 @@
 "link": "https://news.yahoo.co.jp/pickup/6606477"
 },
 {
-"title": "塩パン 韓国スタイルで再ブーム",
-"link": "https://news.yahoo.co.jp/pickup/6606462"
+"title": "新免税制度 買い物控える訪日客",
+"link": "https://news.yahoo.co.jp/pickup/6606522"
 },
 {
-"title": "マック×鬼滅 抽選販売にした理由",
-"link": "https://news.yahoo.co.jp/pickup/6606436"
+"title": "愛されるロングセラー菓子の戦略",
+"link": "https://news.yahoo.co.jp/pickup/6606530"
+},
+{
+"title": "塩パン 韓国スタイルで再ブーム",
+"link": "https://news.yahoo.co.jp/pickup/6606462"
 }
 ]
 },
@@ -157,6 +157,10 @@
 "name": "IT",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "米4州司法長官ら 米中AI大手提訴",
+"link": "https://news.yahoo.co.jp/pickup/6606511"
+},
 {
 "title": "EU AIによる解雇禁止へ法案提案",
 "link": "https://news.yahoo.co.jp/pickup/6606424"
@@ -180,10 +184,6 @@
 {
 "title": "ハッカー協力者拘束 日本警察貢献",
 "link": "https://news.yahoo.co.jp/pickup/6606281"
-},
-{
-"title": "韓国の無料国産AIサービス 詳細",
-"link": "https://news.yahoo.co.jp/pickup/6606270"
 },
 {
 "title": "引っ越し手続きの一元化 課題も",
@@ -234,44 +234,48 @@
 "src": "朝日新聞",
 "items": [
 {
-"title": "宗教法人の不正利用、判断基準示す　令状なしで情報提供　文化庁指針",
-"link": "http://www.asahi.com/articles/ASVDJ3S8KVDJUCVL04QM.html?ref=rss"
+"title": "私的「訓練」に参加の陸自隊員ら5人を逮捕　傷害容疑　長野県警",
+"link": "http://www.asahi.com/articles/ASVDJ6FDGVDJOXIE04CM.html?ref=rss"
 },
 {
-"title": "風力発電所で風車の羽根破損　一部飛散、全基停止　北海道・せたな町",
-"link": "http://www.asahi.com/articles/ASVDJ3QFZVDJIIPE01CM.html?ref=rss"
+"title": "絶えぬストーカー、禁止命令受けても殺人事件に　新たな仕組み課題も",
+"link": "http://www.asahi.com/articles/ASVDJ2TF4VDJUTIL006M.html?ref=rss"
 },
 {
-"title": "「エホバの証人」集会場で聖書燃やした疑い　少年を逮捕、信者と同居",
-"link": "http://www.asahi.com/articles/ASVDJ3GQ0VDJUTIL02BM.html?ref=rss"
+"title": "ストーカー事件で失った妹　どうすれば救えたか、兄が行き着いたのは",
+"link": "http://www.asahi.com/articles/ASVDJ2WFKVDJUTIL00PM.html?ref=rss"
 },
 {
-"title": "福井の女性遺棄事件、49歳男を殺人罪などで起訴　監禁容疑は不起訴",
-"link": "http://www.asahi.com/articles/ASVDJ3FG0VDJOXIE02XM.html?ref=rss"
+"title": "加害者にGPS装着、プログラム受講の義務　ストーカー規制法改正へ",
+"link": "http://www.asahi.com/articles/ASVDJ15KVVDJUTIL00NM.html?ref=rss"
 },
 {
-"title": "アーケード崩れ「下敷きに」高齢女性3人搬送、意識あり　兵庫・明石",
-"link": "http://www.asahi.com/articles/ASVDJ2G28VDJPTIL010M.html?ref=rss"
+"title": "新宿を埋めた政治への抗議　デモ参加者が写真につづった切実な訴え",
+"link": "http://www.asahi.com/articles/ASVDH3PTQVDHUQIP04HM.html?ref=rss"
 },
 {
-"title": "「めっちゃ並ぶ」焼却工場にごみ収集車の列　大阪で処理逼迫、なぜ？",
-"link": "http://www.asahi.com/articles/ASVDJ2JX8VDJOXIE00HM.html?ref=rss"
+"title": "新名神6人死亡、スマホのながら運転暴いた「執念」　捜査員の思いは",
+"link": "http://www.asahi.com/articles/ASVDJ13C2VDJONFB004M.html?ref=rss"
 },
 {
-"title": "赤羽の住宅から乳児遺体　「助けて下さい」留学生の女性から110番",
-"link": "http://www.asahi.com/articles/ASVDJ22DTVDJUTIL00SM.html?ref=rss"
+"title": "煙が充満、炎迫る中で379人脱出　羽田事故「奇跡」までの10分間",
+"link": "http://www.asahi.com/articles/ASVDJ36VGVDJUTIL02CM.html?ref=rss"
 },
 {
-"title": "蔵内前議長ら4県議のマッサージ利用代に公金支出　韓国視察の際に",
-"link": "http://www.asahi.com/articles/ASVDJ2G8NVDJTIPE00MM.html?ref=rss"
+"title": "滑走路上の機体「見つけるの難しい」　羽田事故の再現実験で操縦士",
+"link": "http://www.asahi.com/articles/ASVDJ31PXVDJUTIL032M.html?ref=rss"
 },
 {
-"title": "高円宮記念日韓交流基金の顕彰式典 、名誉総裁の久子さまがねぎらい",
-"link": "http://www.asahi.com/articles/ASVDJ31X5VDJUTIL004M.html?ref=rss"
+"title": "JAL機長の脱出指示、当初は乗客140人に伝わらず　羽田事故",
+"link": "http://www.asahi.com/articles/ASVDJ34LYVDJUTIL015M.html?ref=rss"
 },
 {
-"title": "「いばらき女将カード」再び　21人の魅力を発信へ、ラップも新登場",
-"link": "http://www.asahi.com/articles/ASVDJ2GMMVDJUJHB004M.html?ref=rss"
+"title": "人間、理性失うものだから…　「戦争に頼らない社会を」奥田知志さん",
+"link": "http://www.asahi.com/articles/ASVDJ3GFSVDJTIPE00JM.html?ref=rss"
+},
+{
+"title": "織田翔希、プロ野球巨人に入団へ　米球界挑戦を表明も、交渉受け翻意",
+"link": "http://www.asahi.com/articles/ASVCC1SLLVCCUTQP00XM.html?ref=rss"
 },
 {
 "title": "りくりゅうが結婚発表　三浦璃来さん木原龍一さん「支え合いながら」",
@@ -286,12 +290,8 @@
 "link": "http://www.asahi.com/articles/ASVDH3PSTVDHOXIE01BM.html?ref=rss"
 },
 {
-"title": "関東・東京地区の21世紀枠候補　秋に県16強の湘南　春の選抜野球",
-"link": "http://www.asahi.com/articles/ASVDG3SHRVDGULOB00XM.html?ref=rss"
-},
-{
-"title": "新スタジアム整備「候補地」に遺跡　「保護の観点を」考古学者ら要望",
-"link": "http://www.asahi.com/articles/ASVDG31PNVDGPPZB001M.html?ref=rss"
+"title": "JT、米たばこ大手と英インペリアル買収検討 　5.9兆円規模か",
+"link": "http://www.asahi.com/articles/ASVDK0BM4VDKULFA024M.html?ref=rss"
 }
 ]
 }
