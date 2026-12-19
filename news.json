@@ -1,41 +1,41 @@
 {
-"at": "12-19 18:15",
+"at": "12-20 00:01",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "安保3文書改定 米露など各国反応",
-"link": "https://news.yahoo.co.jp/pickup/6606811"
+"title": "地震続発の恐れ 調査委「注意を」",
+"link": "https://news.yahoo.co.jp/pickup/6606873"
 },
 {
-"title": "予報官泣かせ 難しい関東の雪予想",
-"link": "https://news.yahoo.co.jp/pickup/6606808"
+"title": "20日関東で積雪恐れ 路面凍結注意",
+"link": "https://news.yahoo.co.jp/pickup/6606879"
 },
 {
-"title": "住宅で刃物刺さった女性発見 死亡",
-"link": "https://news.yahoo.co.jp/pickup/6606817"
+"title": "27年度の防衛省予算案 全容が判明",
+"link": "https://news.yahoo.co.jp/pickup/6606877"
 },
 {
-"title": "車事故現場 マンホールで女児発見",
-"link": "https://news.yahoo.co.jp/pickup/6606822"
+"title": "私的訓練 陸自で死亡通知出されず",
+"link": "https://news.yahoo.co.jp/pickup/6606868"
 },
 {
-"title": "新作「デューン」中国で試写中止",
-"link": "https://news.yahoo.co.jp/pickup/6606836"
+"title": "「家族じまい」相談 年末増加の訳",
+"link": "https://news.yahoo.co.jp/pickup/6606858"
 },
 {
-"title": "「ランチ忘年会」開催の動き拡大",
-"link": "https://news.yahoo.co.jp/pickup/6606837"
+"title": "織田の巨人入り ドラフト巡る疑問",
+"link": "https://news.yahoo.co.jp/pickup/6606880"
 },
 {
-"title": "織田翔希の巨人入り 筒香嘉智持論",
-"link": "https://news.yahoo.co.jp/pickup/6606812"
+"title": "湯婆婆役の安達祐実 台湾の客称賛",
+"link": "https://news.yahoo.co.jp/pickup/6606874"
 },
 {
-"title": "NARUTOの新作 ジャンプで連載へ",
-"link": "https://news.yahoo.co.jp/pickup/6606833"
+"title": "モー娘。2年間で7人目の卒業発表",
+"link": "https://news.yahoo.co.jp/pickup/6606878"
 }
 ]
 },
@@ -44,36 +44,36 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "北海道三陸沖 後発巨大地震に注意",
-"link": "https://news.yahoo.co.jp/pickup/6606752"
+"title": "地震続発の恐れ 調査委「注意を」",
+"link": "https://news.yahoo.co.jp/pickup/6606873"
 },
 {
-"title": "後発地震情報 持ち出し品の携帯を",
-"link": "https://news.yahoo.co.jp/pickup/6606786"
+"title": "後発地震情報 冬場避難の注意点",
+"link": "https://news.yahoo.co.jp/pickup/6606866"
 },
 {
 "title": "後発地震情報 対象地域の週間天気",
 "link": "https://news.yahoo.co.jp/pickup/6606835"
 },
 {
-"title": "関東20-21日大雪恐れ 交通影響か",
-"link": "https://news.yahoo.co.jp/pickup/6606791"
+"title": "私的訓練 陸自で死亡通知出されず",
+"link": "https://news.yahoo.co.jp/pickup/6606868"
 },
 {
-"title": "政府閣議決定 安保3文書の内容は",
-"link": "https://news.yahoo.co.jp/pickup/6606776"
+"title": "27年度の防衛省予算案 全容が判明",
+"link": "https://news.yahoo.co.jp/pickup/6606877"
 },
 {
-"title": "安保文書 注釈に安倍元首相の名前",
-"link": "https://news.yahoo.co.jp/pickup/6606804"
+"title": "20日午後～ 関東の山沿い大雪恐れ",
+"link": "https://news.yahoo.co.jp/pickup/6606850"
 },
 {
-"title": "陸尉死亡 防衛相に首相「検証を」",
-"link": "https://news.yahoo.co.jp/pickup/6606775"
+"title": "20日関東で積雪恐れ 路面凍結注意",
+"link": "https://news.yahoo.co.jp/pickup/6606879"
 },
 {
-"title": "ホームドア 撮り鉄が危険な撮影",
-"link": "https://news.yahoo.co.jp/pickup/6606809"
+"title": "「家族じまい」相談 年末増加の訳",
+"link": "https://news.yahoo.co.jp/pickup/6606858"
 }
 ]
 },
@@ -81,6 +81,10 @@
 "name": "国際",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "ウ大統領 一時停戦は「良い機会」",
+"link": "https://news.yahoo.co.jp/pickup/6606855"
+},
 {
 "title": "来年に米朝首脳会談 米大統領意欲",
 "link": "https://news.yahoo.co.jp/pickup/6606783"
@@ -98,16 +102,12 @@
 "link": "https://news.yahoo.co.jp/pickup/6606811"
 },
 {
-"title": "中国がけん制 新安保3文書巡り",
-"link": "https://news.yahoo.co.jp/pickup/6606739"
+"title": "日本の3社 米商務省が輸出規制",
+"link": "https://news.yahoo.co.jp/pickup/6606849"
 },
 {
 "title": "NYで道路大規模陥没 老朽化課題",
 "link": "https://news.yahoo.co.jp/pickup/6606773"
-},
-{
-"title": "伊で移民船が岩礁衝突 14人死亡",
-"link": "https://news.yahoo.co.jp/pickup/6606778"
 },
 {
 "title": "新作「デューン」中国で試写中止",
@@ -124,32 +124,32 @@
 "link": "https://news.yahoo.co.jp/pickup/6606756"
 },
 {
-"title": "住宅ローン軽減策を強化へ 国交相",
-"link": "https://news.yahoo.co.jp/pickup/6606740"
-},
-{
 "title": "住宅ローン 識者「冷静な判断を」",
 "link": "https://news.yahoo.co.jp/pickup/6606782"
+},
+{
+"title": "利上げ決定 住宅購入者「想定外」",
+"link": "https://news.yahoo.co.jp/pickup/6606851"
+},
+{
+"title": "「人生100年時代」働く60代の不安",
+"link": "https://news.yahoo.co.jp/pickup/6606867"
 },
 {
 "title": "カバヤ食品 全商品の出荷停止",
 "link": "https://news.yahoo.co.jp/pickup/6606749"
 },
 {
+"title": "返礼品にクロマグロ1本 舞鶴市",
+"link": "https://news.yahoo.co.jp/pickup/6606869"
+},
+{
 "title": "「ランチ忘年会」開催の動き拡大",
 "link": "https://news.yahoo.co.jp/pickup/6606837"
 },
 {
-"title": "変わる駅ナカ なぜラーメン店増加",
-"link": "https://news.yahoo.co.jp/pickup/6606788"
-},
-{
 "title": "「忘年会離れ」は本当? 街の声は",
 "link": "https://news.yahoo.co.jp/pickup/6606792"
-},
-{
-"title": "コインランドリー進化 楽しむ場に",
-"link": "https://news.yahoo.co.jp/pickup/6606818"
 }
 ]
 },
@@ -157,6 +157,10 @@
 "name": "IT",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "AI利用料が増大 企業の悩みの種に",
+"link": "https://news.yahoo.co.jp/pickup/6606856"
+},
 {
 "title": "シュレッダー細断文をAI復元 話題",
 "link": "https://news.yahoo.co.jp/pickup/6606810"
@@ -184,10 +188,6 @@
 {
 "title": "Google制裁金1600億円支払い合意",
 "link": "https://news.yahoo.co.jp/pickup/6606581"
-},
-{
-"title": "建設業界のAI 若手成長どう支える",
-"link": "https://news.yahoo.co.jp/pickup/6606549"
 }
 ]
 },
@@ -195,6 +195,10 @@
 "name": "科学",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "26歳で全身性脱毛症に 描いた理想",
+"link": "https://news.yahoo.co.jp/pickup/6606857"
+},
 {
 "title": "排泄物で発電 研究する大学院生",
 "link": "https://news.yahoo.co.jp/pickup/6606814"
@@ -222,10 +226,6 @@
 {
 "title": "なぜ各地で「120年に1度」の開花",
 "link": "https://news.yahoo.co.jp/pickup/6606637"
-},
-{
-"title": "空気中CO2からプラ合成 技術開発",
-"link": "https://news.yahoo.co.jp/pickup/6606635"
 }
 ]
 },
@@ -234,16 +234,24 @@
 "src": "朝日新聞",
 "items": [
 {
-"title": "一方通行を逆走しひき逃げか　歩行中の女性はねられ死亡　横浜・中区",
-"link": "http://www.asahi.com/articles/ASVDM2QJ0VDMULOB002M.html?ref=rss"
-},
-{
-"title": "安保3文書決定翌日、国会前に5万人　政治に抗議、全国各地でデモ",
+"title": "「私がデモに来た理由」　安保3文書の決定翌日、全国各地で抗議の声",
 "link": "http://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html?ref=rss"
 },
 {
-"title": "車の下敷きになり女性死亡、女児もマンホールに転落し意識なし　大阪",
+"title": "車の下敷きで女性死亡、女児はマンホール転落　運転の男を逮捕　大阪",
 "link": "http://www.asahi.com/articles/ASVDM25Z5VDMUCVL009M.html?ref=rss"
+},
+{
+"title": "右脇腹に包丁、78歳女性の遺体が見つかる　群馬・太田市の住宅で",
+"link": "http://www.asahi.com/articles/ASVDM340LVDMUHNB001M.html?ref=rss"
+},
+{
+"title": "高校生エール甲子園で3校表彰　今年創設、身近な社会問題解決に挑む",
+"link": "http://www.asahi.com/articles/ASVDM2PNKVDMUTIL01WM.html?ref=rss"
+},
+{
+"title": "一方通行を逆走しひき逃げか　歩行中の女性はねられ死亡　横浜・中区",
+"link": "http://www.asahi.com/articles/ASVDM2QJ0VDMULOB002M.html?ref=rss"
 },
 {
 "title": "「お父さんは帰ってこない」　王将社長射殺事件13年、遺族らが追悼",
@@ -266,15 +274,15 @@
 "link": "http://www.asahi.com/articles/ASVDL7D2DVDLUDCB001M.html?ref=rss"
 },
 {
-"title": "戦後も沈黙した日本人「慰安婦」　声を上げられなかったのはなぜか",
-"link": "http://www.asahi.com/articles/ASVDH2PRZVDHUTFL018M.html?ref=rss"
+"title": "小林悠が涙の現役最終戦「ボロボロになるまで」　川崎一筋17年に幕",
+"link": "http://www.asahi.com/articles/ASVDM413KVDMUTQP011M.html?ref=rss"
 },
 {
-"title": "「子の気持ちがわからない」「民間で過ごした方が…」首長たちの本音",
-"link": "http://www.asahi.com/articles/ASVDK2TBBVDKOXIE04MM.html?ref=rss"
+"title": "関大野球部が日本一祝賀会　中日・金丸ら卒業生も出席「刺激うけた」",
+"link": "http://www.asahi.com/articles/ASVDM3T4BVDMPTQP008M.html?ref=rss"
 },
 {
-"title": "吉田麻也が国内復帰、地元のJ1長崎に完全移籍　「帰ってきたばい」",
+"title": "吉田麻也が国内復帰「J2に落ちたら引退」、地元の長崎に完全移籍",
 "link": "http://www.asahi.com/articles/ASVDM1QD8VDMUTQP00LM.html?ref=rss"
 },
 {
@@ -284,14 +292,6 @@
 {
 "title": "具志堅用高氏に沖縄県民栄誉賞授与へ　ボクシングで13度の王座防衛",
 "link": "http://www.asahi.com/articles/ASVDL251NVDLTPOB002M.html?ref=rss"
-},
-{
-"title": "横浜高・織田翔希、巨人入り表明　「松井監督のもとで野球がしたい」",
-"link": "http://www.asahi.com/articles/ASVDL0Q56VDLUTQP01ZM.html?ref=rss"
-},
-{
-"title": "FIFA理事会から帰国の田嶋氏　会長選撤退の声に「最後まで行く」",
-"link": "http://www.asahi.com/articles/ASVDK33LRVDKUTQP01LM.html?ref=rss"
 }
 ]
 }
