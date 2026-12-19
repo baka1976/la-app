@@ -1,41 +1,41 @@
 {
-"at": "12-20 04:07",
+"at": "12-20 08:53",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "地震続発の恐れ 調査委「注意を」",
-"link": "https://news.yahoo.co.jp/pickup/6606873"
+"title": "関東 21日朝にかけて積雪の可能性",
+"link": "https://news.yahoo.co.jp/pickup/6606888"
 },
 {
-"title": "20日関東で積雪恐れ 路面凍結注意",
-"link": "https://news.yahoo.co.jp/pickup/6606879"
+"title": "生活保護の申請件数 5年で16%増",
+"link": "https://news.yahoo.co.jp/pickup/6606884"
 },
 {
-"title": "27年度の防衛省予算案 全容が判明",
-"link": "https://news.yahoo.co.jp/pickup/6606877"
+"title": "陸尉死亡3日後 全身あざを省把握",
+"link": "https://news.yahoo.co.jp/pickup/6606887"
 },
 {
-"title": "私的訓練 陸自で死亡通知出されず",
-"link": "https://news.yahoo.co.jp/pickup/6606868"
+"title": "住宅で女性死亡 車窃盗疑い孫逮捕",
+"link": "https://news.yahoo.co.jp/pickup/6606889"
 },
 {
-"title": "「家族じまい」相談 年末増加の訳",
-"link": "https://news.yahoo.co.jp/pickup/6606858"
+"title": "保護猫 市長が「秘書官」任命意向",
+"link": "https://news.yahoo.co.jp/pickup/6606886"
 },
 {
-"title": "織田の巨人入り ドラフト巡る疑問",
-"link": "https://news.yahoo.co.jp/pickup/6606880"
+"title": "ナゲッツ加入の八村「楽しみ」",
+"link": "https://news.yahoo.co.jp/pickup/6606890"
+},
+{
+"title": "松木玖生 強烈ヘッド弾で勝利貢献",
+"link": "https://news.yahoo.co.jp/pickup/6606882"
 },
 {
 "title": "湯婆婆役の安達祐実 台湾の客称賛",
 "link": "https://news.yahoo.co.jp/pickup/6606874"
-},
-{
-"title": "モー娘。2年間で7人目の卒業発表",
-"link": "https://news.yahoo.co.jp/pickup/6606878"
 }
 ]
 },
@@ -43,6 +43,14 @@
 "name": "国内",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "関東 21日朝にかけて積雪の可能性",
+"link": "https://news.yahoo.co.jp/pickup/6606888"
+},
+{
+"title": "陸尉死亡3日後 全身あざを省把握",
+"link": "https://news.yahoo.co.jp/pickup/6606887"
+},
 {
 "title": "地震続発の恐れ 調査委「注意を」",
 "link": "https://news.yahoo.co.jp/pickup/6606873"
@@ -52,10 +60,6 @@
 "link": "https://news.yahoo.co.jp/pickup/6606866"
 },
 {
-"title": "後発地震情報 対象地域の週間天気",
-"link": "https://news.yahoo.co.jp/pickup/6606835"
-},
-{
 "title": "私的訓練 陸自で死亡通知出されず",
 "link": "https://news.yahoo.co.jp/pickup/6606868"
 },
@@ -64,12 +68,8 @@
 "link": "https://news.yahoo.co.jp/pickup/6606877"
 },
 {
-"title": "20日午後～ 関東の山沿い大雪恐れ",
-"link": "https://news.yahoo.co.jp/pickup/6606850"
-},
-{
-"title": "20日関東で積雪恐れ 路面凍結注意",
-"link": "https://news.yahoo.co.jp/pickup/6606879"
+"title": "生活保護の申請件数 5年で16%増",
+"link": "https://news.yahoo.co.jp/pickup/6606884"
 },
 {
 "title": "「家族じまい」相談 年末増加の訳",
@@ -234,6 +234,34 @@
 "src": "朝日新聞",
 "items": [
 {
+"title": "「多少怪しくても」頼った姫路独協大　経営難で狭まる譲渡先の選択肢",
+"link": "http://www.asahi.com/articles/ASVDD3JSBVDDPTIL00ZM.html?ref=rss"
+},
+{
+"title": "現金と接待、4億円要求　姫路独協大の譲渡交渉にいた男性は何者か",
+"link": "http://www.asahi.com/articles/ASVDD3FGQVDDPTIL00YM.html?ref=rss"
+},
+{
+"title": "現金・接待、報告書改変も　姫路独協大の譲渡交渉、第三者委の認定は",
+"link": "http://www.asahi.com/articles/ASVDD3R4TVDDPTIL00FM.html?ref=rss"
+},
+{
+"title": "大学譲渡、決断遅れれば選択肢狭く　姫路独協大の問題から学ぶ教訓は",
+"link": "http://www.asahi.com/articles/ASVDD3T1WVDDPTIL00LM.html?ref=rss"
+},
+{
+"title": "落ち葉の掃除、誰が担う？　悩む86歳「木を切って」　市の事情は",
+"link": "http://www.asahi.com/articles/ASVDL3D3MVDLUJHB00JM.html?ref=rss"
+},
+{
+"title": "共同住宅に血を流した男性の遺体　北海道弟子屈町",
+"link": "http://www.asahi.com/articles/ASVDM6T4XVDMIIPE00XM.html?ref=rss"
+},
+{
+"title": "「けがしても責任ない」と念書、逮捕の元自衛官が説明　陸自3尉死亡",
+"link": "http://www.asahi.com/articles/ASVDM3DJJVDMOXIE010M.html?ref=rss"
+},
+{
 "title": "「私がデモに来た理由」　安保3文書の決定翌日、全国各地で抗議の声",
 "link": "http://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html?ref=rss"
 },
@@ -246,32 +274,16 @@
 "link": "http://www.asahi.com/articles/ASVDM340LVDMUHNB001M.html?ref=rss"
 },
 {
-"title": "高校生エール甲子園で3校表彰　今年創設、身近な社会問題解決に挑む",
-"link": "http://www.asahi.com/articles/ASVDM2PNKVDMUTIL01WM.html?ref=rss"
+"title": "ヤクルト・茂木栄五郎選手が引退へ　「悔いはない」楽天では主将も",
+"link": "http://www.asahi.com/articles/ASVDL41DZVDLUTIL00BM.html?ref=rss"
 },
 {
-"title": "一方通行を逆走しひき逃げか　歩行中の女性はねられ死亡　横浜・中区",
-"link": "http://www.asahi.com/articles/ASVDM2QJ0VDMULOB002M.html?ref=rss"
+"title": "「全部茂木のせい」背中押したヤジ　プロ野球引退、神宮と仙台に思い",
+"link": "http://www.asahi.com/articles/ASVDL44MMVDLUTIL03HM.html?ref=rss"
 },
 {
-"title": "「お父さんは帰ってこない」　王将社長射殺事件13年、遺族らが追悼",
-"link": "http://www.asahi.com/articles/ASVDM167ZVDMPLZB00CM.html?ref=rss"
-},
-{
-"title": "熊本県荒尾市で住宅火災　焼け跡から2遺体　住人夫婦と連絡取れず",
-"link": "http://www.asahi.com/articles/ASVDM14B5VDMTIPE003M.html?ref=rss"
-},
-{
-"title": "福島の除染土、秋田市で再生利用　花壇に約1立方メートルを投入",
-"link": "http://www.asahi.com/articles/ASVDM0GWCVDMUBUB001M.html?ref=rss"
-},
-{
-"title": "羊神社は人気だメェ～　愛知で参拝客続々、もふもふお守りは品切れ",
-"link": "http://www.asahi.com/articles/ASVDL2JGQVDLOIPE00SM.html?ref=rss"
-},
-{
-"title": "住宅火災で4人搬送、60代の母親と30代の息子が死亡　千葉・柏",
-"link": "http://www.asahi.com/articles/ASVDL7D2DVDLUDCB001M.html?ref=rss"
+"title": "日大アメフト「有志の会」が1部昇格へ　23年の廃部から再建途中",
+"link": "http://www.asahi.com/articles/ASVDM44F7VDMUTQP010M.html?ref=rss"
 },
 {
 "title": "小林悠が涙の現役最終戦「ボロボロになるまで」　川崎一筋17年に幕",
@@ -280,18 +292,6 @@
 {
 "title": "関大野球部が日本一祝賀会　中日・金丸ら卒業生も出席「刺激うけた」",
 "link": "http://www.asahi.com/articles/ASVDM3T4BVDMPTQP008M.html?ref=rss"
-},
-{
-"title": "吉田麻也が国内復帰「J2に落ちたら引退」、地元の長崎に完全移籍",
-"link": "http://www.asahi.com/articles/ASVDM1QD8VDMUTQP00LM.html?ref=rss"
-},
-{
-"title": "【まとめてわかる】横浜高・織田翔希、注目の理由と進路決断の背景は",
-"link": "http://www.asahi.com/articles/ASVDC21F2VDCUTQP01GM.html?ref=rss"
-},
-{
-"title": "具志堅用高氏に沖縄県民栄誉賞授与へ　ボクシングで13度の王座防衛",
-"link": "http://www.asahi.com/articles/ASVDL251NVDLTPOB002M.html?ref=rss"
 }
 ]
 }
