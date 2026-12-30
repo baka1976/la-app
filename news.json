@@ -1,41 +1,41 @@
 {
-"at": "12-30 08:40",
+"at": "12-30 15:30",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "路面凍結 帰省ラッシュに影響大",
-"link": "https://news.yahoo.co.jp/pickup/6608116"
+"title": "世田谷一家殺害26年 解決願う遺族",
+"link": "https://news.yahoo.co.jp/pickup/6608153"
 },
 {
-"title": "安保理で米孤立 キューバ攻撃巡り",
-"link": "https://news.yahoo.co.jp/pickup/6608112"
+"title": "米の攻撃 キューバ住民が不安語る",
+"link": "https://news.yahoo.co.jp/pickup/6608157"
 },
 {
-"title": "逮捕の陸自OB「手加減していた」",
-"link": "https://news.yahoo.co.jp/pickup/6608114"
+"title": "別事故の介抱中はねられ 2人死亡",
+"link": "https://news.yahoo.co.jp/pickup/6608159"
 },
 {
-"title": "大阪で住宅火災 3人逃げ遅れたか",
-"link": "https://news.yahoo.co.jp/pickup/6608111"
+"title": "毎日24時間開く子ども食堂の決意",
+"link": "https://news.yahoo.co.jp/pickup/6608131"
 },
 {
-"title": "米当局 ドア巡りテスラ車調査拡大",
-"link": "https://news.yahoo.co.jp/pickup/6608117"
+"title": "秋葉原のミルクスタンド 休業へ",
+"link": "https://news.yahoo.co.jp/pickup/6608172"
 },
 {
-"title": "ブライトン三笘薫 年内復帰叶わず",
-"link": "https://news.yahoo.co.jp/pickup/6608113"
+"title": "バド決勝 快進撃の17歳が途中棄権",
+"link": "https://news.yahoo.co.jp/pickup/6608162"
 },
 {
-"title": "慶大のアナリスト 楽天に入団へ",
-"link": "https://news.yahoo.co.jp/pickup/6608109"
+"title": "堂本光一 第1子誕生を発表",
+"link": "https://news.yahoo.co.jp/pickup/6608171"
 },
 {
-"title": "レコ大生放送 ハロプロ2名が欠席",
-"link": "https://news.yahoo.co.jp/pickup/6608118"
+"title": "カエラ 夫の瑛太を支えていきたい",
+"link": "https://news.yahoo.co.jp/pickup/6608166"
 }
 ]
 },
@@ -44,8 +44,16 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "路面凍結 帰省ラッシュに影響大",
-"link": "https://news.yahoo.co.jp/pickup/6608116"
+"title": "原発30km圏の全半壊1.4万件 能登",
+"link": "https://news.yahoo.co.jp/pickup/6608148"
+},
+{
+"title": "青森県で震度4 津波の心配なし",
+"link": "https://news.yahoo.co.jp/pickup/6608144"
+},
+{
+"title": "都心 67年ぶり年越しに本降り雨か",
+"link": "https://news.yahoo.co.jp/pickup/6608142"
 },
 {
 "title": "江東恒死刑囚が死亡 慢性心不全",
@@ -64,16 +72,8 @@
 "link": "https://news.yahoo.co.jp/pickup/6608086"
 },
 {
-"title": "高市首相 つかの間の冬休みに入る",
-"link": "https://news.yahoo.co.jp/pickup/6608015"
-},
-{
-"title": "佳子さま32歳 共生社会の実現望む",
-"link": "https://news.yahoo.co.jp/pickup/6607997"
-},
-{
-"title": "PTA会費を学校で流用 保護者憤り",
-"link": "https://news.yahoo.co.jp/pickup/6608011"
+"title": "毎日24時間開く子ども食堂の決意",
+"link": "https://news.yahoo.co.jp/pickup/6608131"
 }
 ]
 },
@@ -82,36 +82,36 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
+"title": "米の攻撃 キューバ住民が不安語る",
+"link": "https://news.yahoo.co.jp/pickup/6608157"
+},
+{
+"title": "米国民58%キューバ攻撃反対 米紙",
+"link": "https://news.yahoo.co.jp/pickup/6608134"
+},
+{
+"title": "中国海警船 一部を南シナ海に融通",
+"link": "https://news.yahoo.co.jp/pickup/6608130"
+},
+{
+"title": "正恩氏 トランプ氏に今も良い感情",
+"link": "https://news.yahoo.co.jp/pickup/6608127"
+},
+{
 "title": "安保理で米孤立 キューバ攻撃巡り",
 "link": "https://news.yahoo.co.jp/pickup/6608112"
-},
-{
-"title": "米のキューバ攻撃 夜間の奇襲作戦",
-"link": "https://news.yahoo.co.jp/pickup/6608028"
-},
-{
-"title": "米が攻撃 キューバとの対話不透明",
-"link": "https://news.yahoo.co.jp/pickup/6608084"
-},
-{
-"title": "国際法違反との批判 米大統領反発",
-"link": "https://news.yahoo.co.jp/pickup/6608017"
 },
 {
 "title": "露大統領 軍のミス認める異例対応",
 "link": "https://news.yahoo.co.jp/pickup/6608087"
 },
 {
-"title": "韓国機事故2年 政府と遺族に溝",
-"link": "https://news.yahoo.co.jp/pickup/6608027"
+"title": "スパイ同義に指定 故郷露に帰れず",
+"link": "https://news.yahoo.co.jp/pickup/6608155"
 },
 {
 "title": "ロシア クマによる死者前年比6倍",
 "link": "https://news.yahoo.co.jp/pickup/6608103"
-},
-{
-"title": "中国飲食店 ダンスで集客過熱気味",
-"link": "https://news.yahoo.co.jp/pickup/6608006"
 }
 ]
 },
@@ -132,24 +132,24 @@
 "link": "https://news.yahoo.co.jp/pickup/6608077"
 },
 {
-"title": "不正生コン マンション40件で使用",
-"link": "https://news.yahoo.co.jp/pickup/6608089"
-},
-{
 "title": "なぜ円安は続く 日本経済の現状",
 "link": "https://news.yahoo.co.jp/pickup/6608074"
 },
 {
-"title": "ヨーカ堂 中国法人株式9割を譲渡",
-"link": "https://news.yahoo.co.jp/pickup/6608085"
+"title": "秋葉原のミルクスタンド 休業へ",
+"link": "https://news.yahoo.co.jp/pickup/6608172"
+},
+{
+"title": "常温で保存できる牛乳 製造元解説",
+"link": "https://news.yahoo.co.jp/pickup/6608156"
+},
+{
+"title": "ピューロランドがV字回復 背景",
+"link": "https://news.yahoo.co.jp/pickup/6608137"
 },
 {
 "title": "「カラオケ＋α」業界で進む変化",
 "link": "https://news.yahoo.co.jp/pickup/6608115"
-},
-{
-"title": "流出する日本の高級フルーツ 実態",
-"link": "https://news.yahoo.co.jp/pickup/6608046"
 }
 ]
 },
@@ -157,6 +157,22 @@
 "name": "IT",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "ファンがAIで作る原作の続き 波紋",
+"link": "https://news.yahoo.co.jp/pickup/6608170"
+},
+{
+"title": "「Gemini」2モデルのコード流出",
+"link": "https://news.yahoo.co.jp/pickup/6608141"
+},
+{
+"title": "世論ゆがめる? スマホ農場の実態",
+"link": "https://news.yahoo.co.jp/pickup/6608132"
+},
+{
+"title": "AI時代のサイバー攻撃 どう備える",
+"link": "https://news.yahoo.co.jp/pickup/6608122"
+},
 {
 "title": "小学館 約228万人分情報漏えいか",
 "link": "https://news.yahoo.co.jp/pickup/6608102"
@@ -172,22 +188,6 @@
 {
 "title": "古いiOSを狙う攻撃 広がる背景",
 "link": "https://news.yahoo.co.jp/pickup/6608004"
-},
-{
-"title": "政府 資料や個人情報6万件流出か",
-"link": "https://news.yahoo.co.jp/pickup/6607959"
-},
-{
-"title": "AI性暴力 18歳未満時に3.7%被害",
-"link": "https://news.yahoo.co.jp/pickup/6607953"
-},
-{
-"title": "SNSやAI追い風 一人旅じわり人気",
-"link": "https://news.yahoo.co.jp/pickup/6607934"
-},
-{
-"title": "イオンネットスーパー 利用停止",
-"link": "https://news.yahoo.co.jp/pickup/6607925"
 }
 ]
 },
@@ -195,6 +195,14 @@
 "name": "科学",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "年末年始「ほろ酔い入浴」に注意",
+"link": "https://news.yahoo.co.jp/pickup/6608128"
+},
+{
+"title": "ダラダラ飲み注意 歯溶かす酸蝕症",
+"link": "https://news.yahoo.co.jp/pickup/6608126"
+},
 {
 "title": "27年幕開け飾る しぶんぎ座流星群",
 "link": "https://news.yahoo.co.jp/pickup/6608057"
@@ -218,14 +226,6 @@
 {
 "title": "脳死下の臓器提供 2年連続最多",
 "link": "https://news.yahoo.co.jp/pickup/6607861"
-},
-{
-"title": "冬は要注意 侮れないドライアイ",
-"link": "https://news.yahoo.co.jp/pickup/6607807"
-},
-{
-"title": "深海水族館 捕獲も飼育も一苦労",
-"link": "https://news.yahoo.co.jp/pickup/6607777"
 }
 ]
 },
@@ -234,11 +234,27 @@
 "src": "朝日新聞",
 "items": [
 {
+"title": "世田谷殺害事件から26年、一家眠る墓で解決願う　遺族「真相を」",
+"link": "http://www.asahi.com/articles/ASVDZ1HRMVDZUTIL004M.html?ref=rss"
+},
+{
+"title": "「誰にも言ってはいけない」　70代男性が1億7千万円の詐欺被害に",
+"link": "http://www.asahi.com/articles/ASVDZ1Q3PVDZOXIE00DM.html?ref=rss"
+},
+{
+"title": "車15台が絡む多重事故で3人軽傷　北海道の道央道、路面は圧雪状態",
+"link": "http://www.asahi.com/articles/ASVDZ1GQQVDZIIPE00BM.html?ref=rss"
+},
+{
+"title": "大掃除に要注意、12月に事故集中　東京消防庁「安定した足場を」",
+"link": "http://www.asahi.com/articles/ASVDZ165JVDZUTIL002M.html?ref=rss"
+},
+{
 "title": "物価高の冬、炊き出しに若者も　支援者「生活に困っていたら来て」",
 "link": "http://www.asahi.com/articles/ASVDY3DB1VDYPIHB00DM.html?ref=rss"
 },
 {
-"title": "大阪・生野区で住宅火災、家族3人と連絡取れず　近隣にも延焼",
+"title": "大阪・生野区で住宅火災、家族2人と連絡取れず　2人の遺体を発見",
 "link": "http://www.asahi.com/articles/ASVDY7KSYVDYPTIL001M.html?ref=rss"
 },
 {
@@ -258,20 +274,16 @@
 "link": "http://www.asahi.com/articles/ASVDX2GLNVDXUTIL01HM.html?ref=rss"
 },
 {
-"title": "再審請求、証拠開示はどう進める？　最高裁の研究会で裁判官が議論へ",
-"link": "http://www.asahi.com/articles/ASVDL0S4WVDLUTIL01PM.html?ref=rss"
+"title": "「じいじ」はロッテの元首位打者　亡き妻の後押し、63歳で保育士に",
+"link": "http://www.asahi.com/articles/ASVDK00WKVDKOXIE01GM.html?ref=rss"
 },
 {
-"title": "男女2人はねられ死亡　別の事故で路上にいたか　大分・宇佐市の国道",
-"link": "http://www.asahi.com/articles/ASVDY5GG8VDYTIPE00ZM.html?ref=rss"
+"title": "スカート姿で空飛ぶチョリータ　元気をくれるボリビアの女子プロレス",
+"link": "http://www.asahi.com/articles/ASVDS45XLVDSUHBI00FM.html?ref=rss"
 },
 {
-"title": "約1トンの資材に挟まれ、フォークリフト作業員の男性が死亡　大津市",
-"link": "http://www.asahi.com/articles/ASVDY2SJGVDYUCVL00HM.html?ref=rss"
-},
-{
-"title": "千葉市の民家に子ども含む4人の遺体、住人か　服着たまま浴室で発見",
-"link": "http://www.asahi.com/articles/ASVDX737BVDXUDCB001M.html?ref=rss"
+"title": "高校バスケで珍しい風景　他競技にならって「これならいける」と解禁",
+"link": "http://www.asahi.com/articles/ASVDY31D6VDYPTQP00MM.html?ref=rss"
 },
 {
 "title": "「大濠に勝つことがすべてだった」　中部大第一のラストミーティング",
@@ -280,18 +292,6 @@
 {
 "title": "長距離専門の蟻戸一永、混戦1500m初V　「上に行くきっかけに」",
 "link": "http://www.asahi.com/articles/ASVDY3W7PVDYUTQP003M.html?ref=rss"
-},
-{
-"title": "「強制引退」を越えて　42歳のボクサーが挑んだ初のタイトルマッチ",
-"link": "http://www.asahi.com/articles/ASVDY3PLRVDYUTQP001M.html?ref=rss"
-},
-{
-"title": "文法近いモンゴルが有利？　日本語うまい外国出身力士、共通点は",
-"link": "http://www.asahi.com/articles/ASVDS3J56VDSUTQP00KM.html?ref=rss"
-},
-{
-"title": "日本語苦手だった安青錦、スイッチ入った「後ろ、ダメ！　前へ！」",
-"link": "http://www.asahi.com/articles/ASVDS2GHMVDSUTQP00KM.html?ref=rss"
 }
 ]
 }
