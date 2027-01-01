@@ -1,41 +1,41 @@
 {
-"at": "01-01 08:37",
+"at": "01-01 15:56",
 "groups": [
 {
 "name": "主要",
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "能登地震3年 復興住宅は完成5%",
-"link": "https://news.yahoo.co.jp/pickup/6608401"
+"title": "中継・能登地震3年 犠牲者追悼式",
+"link": "https://news.yahoo.co.jp/pickup/6608449"
 },
 {
-"title": "天皇陛下 希望を持って歩める年に",
-"link": "https://news.yahoo.co.jp/pickup/6608397"
+"title": "能登地震3年 あなたの感じたこと",
+"link": "https://news.yahoo.co.jp/pickup/6608423"
 },
 {
-"title": "三が日 北海道～北陸で大雪の恐れ",
-"link": "https://news.yahoo.co.jp/pickup/6608399"
+"title": "大雪や強風影響 鉄道フライト情報",
+"link": "https://news.yahoo.co.jp/pickup/6608450"
 },
 {
-"title": "逮捕の陸自OB 50人をグループ化",
-"link": "https://news.yahoo.co.jp/pickup/6608400"
+"title": "横浜市南区で住宅火災 3人死亡",
+"link": "https://news.yahoo.co.jp/pickup/6608440"
 },
 {
-"title": "各地の「初日の出」SNS上の投稿",
-"link": "https://news.yahoo.co.jp/pickup/6608404"
+"title": "元日の明治神宮で倒木 5人けが",
+"link": "https://news.yahoo.co.jp/pickup/6608454"
 },
 {
-"title": "織田翔希 新年のテーマは「飛躍」",
-"link": "https://news.yahoo.co.jp/pickup/6608403"
+"title": "バレー山内晶大 結婚&第1子誕生",
+"link": "https://news.yahoo.co.jp/pickup/6608452"
 },
 {
-"title": "国分太一 活動再開を巡り声明",
-"link": "https://news.yahoo.co.jp/pickup/6608402"
+"title": "ニューイヤー駅伝 タスキ落下続く",
+"link": "https://news.yahoo.co.jp/pickup/6608444"
 },
 {
-"title": "俳優・齋藤飛鳥が結婚発表",
-"link": "https://news.yahoo.co.jp/pickup/6608393"
+"title": "俳優・森崎ウィン 結婚を発表",
+"link": "https://news.yahoo.co.jp/pickup/6608434"
 }
 ]
 },
@@ -44,8 +44,12 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "三が日 北海道～北陸で大雪の恐れ",
-"link": "https://news.yahoo.co.jp/pickup/6608399"
+"title": "日本海側 7日頃まで雪続く恐れ",
+"link": "https://news.yahoo.co.jp/pickup/6608453"
+},
+{
+"title": "能登地震3年 あなたの感じたこと",
+"link": "https://news.yahoo.co.jp/pickup/6608423"
 },
 {
 "title": "逮捕の陸自OB 50人をグループ化",
@@ -58,10 +62,6 @@
 {
 "title": "首相が年頭所感 不安を希望に変え",
 "link": "https://news.yahoo.co.jp/pickup/6608389"
-},
-{
-"title": "総裁選 対立候補現れるかが焦点",
-"link": "https://news.yahoo.co.jp/pickup/6608382"
 },
 {
 "title": "お年玉もらわぬ小学生増加か 背景",
@@ -82,36 +82,36 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "キューバ大統領 米国に降伏しない",
-"link": "https://news.yahoo.co.jp/pickup/6608276"
+"title": "米の再攻撃浮上に警告 イラン高官",
+"link": "https://news.yahoo.co.jp/pickup/6608429"
 },
 {
-"title": "キューバ攻撃 バンス副大統領沈黙",
-"link": "https://news.yahoo.co.jp/pickup/6608270"
+"title": "米のキューバ攻撃 展開は不透明",
+"link": "https://news.yahoo.co.jp/pickup/6608405"
 },
 {
 "title": "キューバ攻撃の根拠 証拠は乏しく",
 "link": "https://news.yahoo.co.jp/pickup/6608377"
 },
 {
-"title": "米露首脳 ウ和平交渉の再開へ調整",
-"link": "https://news.yahoo.co.jp/pickup/6608266"
+"title": "台湾総統 対米関係は「盤石」強調",
+"link": "https://news.yahoo.co.jp/pickup/6608438"
 },
 {
-"title": "人の漢字は支え合う形 習氏が演説",
-"link": "https://news.yahoo.co.jp/pickup/6608379"
+"title": "習氏 新年演説で台湾側に呼びかけ",
+"link": "https://news.yahoo.co.jp/pickup/6608420"
 },
 {
-"title": "香港の駅構内に不審物 邦人を逮捕",
-"link": "https://news.yahoo.co.jp/pickup/6608261"
+"title": "フーシ派 紅海南部に機雷敷設か",
+"link": "https://news.yahoo.co.jp/pickup/6608411"
 },
 {
 "title": "カシミールで大規模雪崩 65人死亡",
 "link": "https://news.yahoo.co.jp/pickup/6608378"
 },
 {
-"title": "09年以降生まれにたばこ売らず 英",
-"link": "https://news.yahoo.co.jp/pickup/6608332"
+"title": "人の漢字は支え合う形 習氏が演説",
+"link": "https://news.yahoo.co.jp/pickup/6608379"
 }
 ]
 },
@@ -120,20 +120,24 @@
 "src": "Yahoo!ニュース",
 "items": [
 {
-"title": "元日大雪予報 鉄道フライト情報",
-"link": "https://news.yahoo.co.jp/pickup/6608376"
+"title": "大雪や強風影響 鉄道フライト情報",
+"link": "https://news.yahoo.co.jp/pickup/6608450"
+},
+{
+"title": "経済3団体首脳 2027年の展望語る",
+"link": "https://news.yahoo.co.jp/pickup/6608445"
+},
+{
+"title": "年賀状の元日配達 3億通下回る",
+"link": "https://news.yahoo.co.jp/pickup/6608418"
+},
+{
+"title": "こどもNISAスタート 年間60万円",
+"link": "https://news.yahoo.co.jp/pickup/6608413"
 },
 {
 "title": "郵便料金値上げ方針 はがき120円",
 "link": "https://news.yahoo.co.jp/pickup/6608406"
-},
-{
-"title": "中国車を2042年まで販売禁止 米国",
-"link": "https://news.yahoo.co.jp/pickup/6608291"
-},
-{
-"title": "チョコ市場前半戦 2トップけん引",
-"link": "https://news.yahoo.co.jp/pickup/6608309"
 },
 {
 "title": "ケリングCEO謝罪 客への発言巡り",
@@ -146,10 +150,6 @@
 {
 "title": "病院内ユニクロ 想定外のニーズも",
 "link": "https://news.yahoo.co.jp/pickup/6608372"
-},
-{
-"title": "マチアプに疲れ どう距離縮める",
-"link": "https://news.yahoo.co.jp/pickup/6608295"
 }
 ]
 },
@@ -157,6 +157,10 @@
 "name": "IT",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "26年の漏洩情報は前年の23倍 集計",
+"link": "https://news.yahoo.co.jp/pickup/6608451"
+},
 {
 "title": "細断した文書をAIが復元 対策は",
 "link": "https://news.yahoo.co.jp/pickup/6608272"
@@ -184,10 +188,6 @@
 {
 "title": "AI時代のサイバー攻撃 どう備える",
 "link": "https://news.yahoo.co.jp/pickup/6608122"
-},
-{
-"title": "小学館 約228万人分情報漏えいか",
-"link": "https://news.yahoo.co.jp/pickup/6608102"
 }
 ]
 },
@@ -195,6 +195,10 @@
 "name": "科学",
 "src": "Yahoo!ニュース",
 "items": [
+{
+"title": "記憶など「おいしさ」を左右 分析",
+"link": "https://news.yahoo.co.jp/pickup/6608437"
+},
 {
 "title": "選手の生体情報を管理 構想が浮上",
 "link": "https://news.yahoo.co.jp/pickup/6608335"
@@ -222,10 +226,6 @@
 {
 "title": "年末年始「ほろ酔い入浴」に注意",
 "link": "https://news.yahoo.co.jp/pickup/6608128"
-},
-{
-"title": "ダラダラ飲み注意 歯溶かす酸蝕症",
-"link": "https://news.yahoo.co.jp/pickup/6608126"
 }
 ]
 },
@@ -234,44 +234,48 @@
 "src": "朝日新聞",
 "items": [
 {
-"title": "元日の能登半島地震から3年　上空写真で比較する輪島と珠洲の変化",
-"link": "http://www.asahi.com/articles/ASVDS0JG7VDSUQIP02WM.html?ref=rss"
-},
-{
-"title": "マスク姿にティアラなし　写真で振り返る令和の「新年祝賀の儀」は",
-"link": "http://www.asahi.com/articles/ASVDW2RR6VDWUQIP00MM.html?ref=rss"
-},
-{
-"title": "祈りの日、迎えた被災地　変わる姿と変わらぬ思い　能登半島地震3年",
+"title": "「みんなの分まで頑張る」　亡き妻子4人に誓う父　能登半島地震3年",
 "link": "http://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?ref=rss"
 },
 {
-"title": "ガソリンスタンド待ちの車列に軽ワゴン追突、2人死傷　東京・足立区",
-"link": "http://www.asahi.com/articles/ASVD0532FVD0UEFT00LM.html?ref=rss"
+"title": "天皇陛下「国民の幸せと国の発展を祈る」 皇居で新年祝賀の儀",
+"link": "http://www.asahi.com/articles/ASW111DTTW11UQIP008M.html?ref=rss"
 },
 {
-"title": "「幸多く、希望持って歩める年に」　天皇陛下、新年の感想を公表",
-"link": "http://www.asahi.com/articles/ASVDX2T4VVDXUTIL034M.html?ref=rss"
+"title": "ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ",
+"link": "http://www.asahi.com/articles/ASW111H3LW11UTIL002M.html?ref=rss"
 },
 {
-"title": "仮設に1万3千人、復興住宅は完成5％で入居長期化へ　能登地震3年",
-"link": "http://www.asahi.com/articles/ASVDY04CXVDYPQIP00GM.html?ref=rss"
+"title": "元日に火災相次ぐ、7人死亡　横浜、長野、福島で住宅から出火",
+"link": "http://www.asahi.com/articles/ASW1112M7W11UTIL001M.html?ref=rss"
 },
 {
-"title": "妻の首を絞めて殺そうとした疑い　72歳の夫を逮捕、妻はその後死亡",
-"link": "http://www.asahi.com/articles/ASVD04SV8VD0PTJB002M.html?ref=rss"
+"title": "広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり",
+"link": "http://www.asahi.com/articles/ASW11162DW11PITB001M.html?ref=rss"
 },
 {
-"title": "帰郷できない無念さ思い除夜の鐘つく　ハンセン病療養所星塚敬愛園",
-"link": "http://www.asahi.com/articles/ASVD031XDVD0TLTB00JM.html?ref=rss"
+"title": "「粉っぽいもの吸った」徳島でボウリング客12人搬送、いずれも軽症",
+"link": "http://www.asahi.com/articles/ASW110RZQW11PLXB001M.html?ref=rss"
 },
 {
-"title": "2歳の娘を自宅で殺害した疑い　フィリピン国籍の40代母親を逮捕",
-"link": "http://www.asahi.com/articles/ASVD033WHVD0UTPB003M.html?ref=rss"
+"title": "住宅全焼、2人の遺体見つかる　福島県泉崎村",
+"link": "http://www.asahi.com/articles/ASW110RKLW11UNHB001M.html?ref=rss"
 },
 {
-"title": "「外出控えて」 北海道で元日から暴風雪の恐れ、気象台が注意喚起",
-"link": "http://www.asahi.com/articles/ASVD02Q6RVD0IIPE005M.html?ref=rss"
+"title": "長野市で住宅が全焼　焼け跡から2人の遺体　1人が病院に搬送",
+"link": "http://www.asahi.com/articles/ASW110FKTW11UOHB001M.html?ref=rss"
+},
+{
+"title": "横浜市の住宅火災で男女3人が死亡　「建物から火と煙が出ている」",
+"link": "http://www.asahi.com/articles/ASW110DHSW11ULOB001M.html?ref=rss"
+},
+{
+"title": "年賀状離れでも「12年、ようやりました」　つないだ活版のぬくもり",
+"link": "http://www.asahi.com/articles/ASVDZ0H4FVDZUTIL02TM.html?ref=rss"
+},
+{
+"title": "早大が「3冠」か、国学院の初V、青学大4連覇は？　箱根駅伝を展望",
+"link": "http://www.asahi.com/articles/ASVD02G8ZVD0UTQP01ZM.html?ref=rss"
 },
 {
 "title": "元世界4階級王者の井岡一翔が引退表明　「ボクシングは人生の全て」",
@@ -288,10 +292,6 @@
 {
 "title": "絶望→がむしゃらで連覇　山田和哉、世界トップとの約1秒縮めるには",
 "link": "http://www.asahi.com/articles/ASVDZ3QZDVDZUTQP006M.html?ref=rss"
-},
-{
-"title": "「走れない上級生はダメだ」　名城大を今季2冠に導いた、主将の力走",
-"link": "http://www.asahi.com/articles/ASVDZ2Q9RVDZUTQP001M.html?ref=rss"
 }
 ]
 }
